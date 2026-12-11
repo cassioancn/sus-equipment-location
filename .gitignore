@@ -1,0 +1,25 @@
+# Python / venv
+.venv/
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+
+# Data layers (raw and silver are large and reproducible via pipeline)
+data/raw/
+data/silver/
+data/sus.duckdb
+data/sus.duckdb.wal
+
+# Keep gold parquets lightweight for Streamlit Cloud deploy (optional override)
+!data/gold/.gitkeep
+
+# OS / IDE
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+.env
